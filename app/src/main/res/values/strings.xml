@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">016_post_pmob5</string>
+    <string name="profile_image_desc">Gambar profil pengguna</string>
+    <string name="author_label">Penulis</string>
+    <string name="menu_button_desc">Tombol menu posting</string>
+    <string name="post_image_desc">Gambar isi postingan</string>
+    <string name="post_description_placeholder">Keterangan di sini</string>
+
+</resources>
